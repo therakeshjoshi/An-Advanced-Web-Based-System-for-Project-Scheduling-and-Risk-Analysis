@@ -20,7 +20,7 @@ Built with FastAPI · React · PostgreSQL · NetworkX · D3.js
 
 ---
 
-## 📖 About
+##  About
 
 **CritPath** is a project scheduling and simulation tool designed for project managers, engineers, and students. It implements core quantitative project management techniques taught in operations research and industrial engineering courses — specifically **IE 705: Quantitative Methods in Project Management** at IIT Bombay.
 
